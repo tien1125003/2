@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ThS. Trần Thị Cẩm Tiên - Công nghệ Thực phẩm</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">C.T. Tiên</div>
+    <ul class="nav-links">
+      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#ly-lich">Lý lịch</a></li>
+      <li><a href="#cong-bo">Công bố</a></li>
+      <li><a href="#lien-he">Liên hệ</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section id="gioi-thieu" class="hero" data-aos="fade-up">
+    <div class="avatar-container">
+      <img src="avatar.jpg" class="avatar" alt="Ảnh đại diện">
+    </div>
+
+    <h1 data-aos="fade-up" data-aos-delay="200">ThS. TRẦN THỊ CẨM TIÊN</h1>
+
+    <p class="tagline">
+      <span id="typing"></span>
+    </p>
+
+    <p style="max-width: 700px; margin: auto;">
+      Chuyên gia Công nghệ Thực phẩm – Nghiên cứu, bảo quản, chế biến và chuyển giao công nghệ nông sản.
+    </p>
+  </section>
+
+  <!-- Giới thiệu -->
+  <section id="ve-toi" class="about" data-aos="fade-up">
+    <h2>Giới thiệu</h2>
+    <p>
+      Tôi là nhà nghiên cứu trong lĩnh vực Công nghệ Thực phẩm, tập trung vào nâng cao giá trị nông sản nhiệt đới.
+    </p>
+    <p>
+      Với kiến thức vững từ Đại học Cần Thơ, tôi tham gia nghiên cứu PCA, bảo quản, lạnh đông và đánh giá chất lượng nông sản.
+    </p>
+  </section>
+
+  <!-- Lý lịch -->
+  <section id="ly-lich" class="education" data-aos="fade-up">
+    <h2>Lý lịch khoa học</h2>
+
+    <div class="degree">
+      <h3>Thạc sĩ Công nghệ Thực phẩm</h3>
+      <p><strong>Đại học Cần Thơ</strong> | 2022–2024</p>
+      <p>Xếp loại: <span class="highlight">Xuất sắc</span></p>
+    </div>
+
+    <div class="degree">
+      <h3>Kỹ sư Công nghệ Thực phẩm</h3>
+      <p><strong>Đại học Cần Thơ</strong> | 2018–2022</p>
+      <p>Xếp loại: <span class="highlight">Giỏi</span></p>
+    </div>
+
+    <div class="experience">
+      <h3>Trợ giảng Phòng thí nghiệm</h3>
+      <p><strong>Viện CNSH – Thực phẩm, ĐHCT</strong> | 2023–Nay</p>
+      <ul>
+        <li>Hướng dẫn phân tích chất lượng thực phẩm</li>
+        <li>Sử dụng các thiết bị HPLC, GC-MS, máy đo màu</li>
+        <li>Tham gia nghiên cứu & chuyển giao công nghệ</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Công bố -->
+  <section id="cong-bo" class="publications" data-aos="fade-up">
+    <h2>Công bố khoa học</h2>
+
+    <div class="paper">
+      <p><strong>Tiên, T. T. C.</strong> và cộng sự (2025). Nghiên cứu đặc điểm lạnh đông và sự thay đổi chất lượng nhãn Idor.</p>
+    </div>
+
+    <div class="paper">
+      <p><strong>Tiên, T. T. C.</strong> và cộng sự (2025). Ứng dụng PCA đánh giá chất lượng bốn giống nhãn tại ĐBSCL.</p>
+    </div>
+  </section>
+
+  <!-- Liên hệ -->
+  <section id="lien-he" class="contact" data-aos="fade-up">
+    <h2>Liên hệ</h2>
+    <ul class="contact-list">
+      <li>📧 Email: <a href="mailto:Trancamtien332000@gmail.com">Trancamtien332000@gmail.com</a></li>
+      <li>🔗 ORCID: 0009-0003-7268-4755</li>
+      <li>🏫 ĐH Cần Thơ – Viện CNSH & Thực phẩm</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - ThS. Trần Thị Cẩm Tiên</p>
+  </footer>
+
+  <!-- AOS script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- Typed.js -->
+  <script>
+    AOS.init({ duration: 900, once: true });
+
+    new Typed("#typing", {
+      strings: [
+        "Chuyên gia Công nghệ Thực phẩm",
+        "Nhà nghiên cứu trẻ",
+        "Ứng dụng PCA",
+        "Chuyển giao công nghệ nông sản"
+      ],
+      typeSpeed: 45,
+      backSpeed: 25,
+      loop: true
+    });
+  </script>
+
+</body>
+</html>
